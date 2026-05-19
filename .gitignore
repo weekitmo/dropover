@@ -1,0 +1,55 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode
+DerivedData/
+build/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# App/package artifacts
+*.app
+*.dSYM
+*.dSYM.zip
+*.ipa
+*.pkg
+*.dmg
+*.xcarchive
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+/tmp/
+
+# Environment / local config
+.env
+.env.*
+!.env.example
+
+# Test / coverage artifacts
+.coverage/
+coverage/
+TestResults/
+
+# Keep dependency lockfiles trackable if generated intentionally.
+# Package.resolved
